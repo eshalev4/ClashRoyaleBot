@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+# Runtime state file used by bot.py and manager.py
+bot_state.json
+.vscode/
+.idea/
